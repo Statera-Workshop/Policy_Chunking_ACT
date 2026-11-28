@@ -51,7 +51,7 @@ from lerobot.policies.factory import get_policy_class
 policy = get_policy_class('act').from_pretrained('pusht_act_s777')
 ```
 
-**Licence note.** LeRobot (used unchanged, not included) is Apache-2.0; PushT data MIT. See THIRD_PARTY.md.
+**Licence.** Code, documentation and the released weights of this repository: Apache-2.0 (`LICENSE`, `NOTICE`). LeRobot (used unchanged, not included) is Apache-2.0; PushT data MIT. See THIRD_PARTY.md.
 
 ## Run
 
