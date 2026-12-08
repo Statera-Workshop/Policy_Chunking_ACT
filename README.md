@@ -33,7 +33,6 @@ Ubuntu, one RTX 4070 Laptop GPU (8 GB), Python 3.12, PyTorch 2.10+, LeRobot 0.7.
 
 | Run | Execution | Seeds | Success, own instruction (range) | Follow, swapped instruction (range) | Habit, swapped (range) | Best follow (step) |
 | --- | --- | --- | --- | --- | --- | --- |
-| `socreach10k_act` | checkpoint value | 1 | 0.075 | 0.095 | 0.070 | 0.115 (12000) |
 | `socreach_act` | checkpoint value | 2 | 0.098 (0.005) | 0.092 (0.035) | 0.098 (0.005) | 0.128 (11000) |
 
 ### Tensor test
@@ -44,7 +43,7 @@ Ubuntu, one RTX 4070 Laptop GPU (8 GB), Python 3.12, PyTorch 2.10+, LeRobot 0.7.
 
 ## Weights
 
-Release **v1.0** (2 files, SHA-256 in `SHA256SUMS.txt`): `pusht_act_s777.tar` (20000 steps), `pusht_act_s778.tar` (20000 steps) - the LeRobot `pretrained_model` folder of the last checkpoint, including the normaliser statistics.
+Release **v1.0** (2 files, SHA-256 in `SHA256SUMS.txt`): `pusht_act_s777.tar`, `pusht_act_s778.tar` - the LeRobot `pretrained_model` folder of the last checkpoint (20000 steps), including the normaliser statistics.
 
 ```python
 import tarfile; tarfile.open('pusht_act_s777.tar').extractall('.')
